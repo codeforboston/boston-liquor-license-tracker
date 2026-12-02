@@ -1,9 +1,13 @@
 name: Lint comments
 
+# pull_request (not pull_request_target): the PR's own code is checked out and
+# its npm packages installed, so it must not run with the base repo's secrets.
+# PRs from forks get a read-only token; reviewdog then reports findings as
+# annotations instead of review comments.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
-    paths: ['client/**']
+    paths: ['client/**', '.github/workflows/lint.yml']
 
 jobs:
   eslint:
@@ -13,13 +17,10 @@ jobs:
       contents: read
       pull-requests: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          # Checkout the PR code, not the base branch
-          ref: ${{ github.event.pull_request.head.sha }}
-      - uses: actions/setup-node@v6
-        with:
-          node-version: '20'
+          node-version: lts/*
       - run: npm ci
         working-directory: ./client
       - uses: reviewdog/action-eslint@v1
@@ -38,13 +39,10 @@ jobs:
       contents: read
       pull-requests: write
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          # Checkout the PR code, not the base branch
-          ref: ${{ github.event.pull_request.head.sha }}
-      - uses: actions/setup-node@v6
-        with:
-          node-version: '20'
+          node-version: lts/*
       - run: npm ci
         working-directory: ./client
       - uses: reviewdog/action-stylelint@v1

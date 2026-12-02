@@ -1,12 +1,15 @@
 import tableStyles from "./recent-application-table.module.css";
 import CustomTable, { CellFormat } from "@components/ui/table";
+import { buttonVariants } from "@components/ui/button-variants";
+import { cn } from "@/lib/utils";
 import {
   BusinessLicense,
   EligibleBostonZipcode,
   getApplicantsByZipcode,
   ApplicationStatusType,
   ApplicationStatusTypes,
-  validateBusinessLicense,
+  getValidLicenses,
+  eligibleBostonZipcodes,
   getApplicantsByApplicationStatus,
 } from "../../../services/data-interface/data-interface";
 import { RowWithSubRows } from "@components/ui/table";
@@ -98,22 +101,14 @@ const RecentApplicationTable = () => {
   const initialZip =
     isDeepLinked && zip && isEligibleBostonZipCode(zip) ? zip : undefined;
 
+  // Start with the same zips ZipCodeFilter selects on mount, so the first
+  // render already shows every row instead of an empty table (#288).
   const [zipcodeList, setZipcodeList] = useState<Set<EligibleBostonZipcode>>(
-    new Set(),
+    () => (initialZip ? new Set([initialZip]) : eligibleBostonZipcodes),
   );
-  const [data, setData] = useState<BusinessLicense[]>([]);
-
-  useEffect(() => {
-    const tmp = [];
-    for (const license of licenseData) {
-      const validated = validateBusinessLicense(license);
-      if (validated.valid) {
-        tmp.push(validated.data);
-      }
-    }
-
-    setData(tmp);
-  }, []);
+  // Bundled data, validated during the first render so the table never
+  // renders empty and then jumps (layout shift, #288).
+  const [data] = useState<BusinessLicense[]>(() => getValidLicenses(licenseData));
 
   useEffect(() => {
     if (!isDeepLinked) return;
@@ -330,7 +325,11 @@ const RecentApplicationTable = () => {
         <div className={tableStyles.legendContainer}>
           <DialogTrigger>
             <Button
-              className={`${tableStyles.tableLegend} gap-[10px] bg-ui-gray px-[16px] py-[8px] rounded-[8px]`}
+              className={cn(
+                buttonVariants({ variant: "secondary", size: "sm" }),
+                tableStyles.tableLegend,
+                "flex gap-[10px]",
+              )}
             >
               <div>
                 <FormattedMessage id="database.recentApplications.tableLegend" />
