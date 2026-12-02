@@ -203,6 +203,6 @@
   "notFound.beerPourImageAlt": "Cantinero sirviendo una cerveza de un grifo",
   "notFound.heading": "Esta página no está disponible en este momento",
   "notFound.message": "La página que está buscando no existe o se ha movido, asegúrese de haber ingresado la URL correcta",
-  "notFound.pageTitle": "Página No Encontrada",
+  "notFound.pageTitle": "Página No Encontrada"
 
 }
