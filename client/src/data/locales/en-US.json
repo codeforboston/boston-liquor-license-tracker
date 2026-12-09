@@ -140,7 +140,7 @@
   "resources.basicResources.glossary.cordials.term": "Cordials",
   "resources.basicResources.glossary.cordials.text": "A special license type which can be added on top of a Wine & Malt License. These licenses are a compromise that allows businesses to offer a wider range of alcoholic selections on their menus. Businesses with a Wine & Malt license can choose to petition to add Liqueurs to their license and there is no limit to these licenses outside of the Standard Wine & Malt. For the purposes of this License, Cordials are considered any “Liqueur or cordial”, all alcoholic beverages manufactured or produced by mixing distilled spirits with or over fruits, flowers, plants etc., containing no less than two and one-half percent sugar by weight.",
   "resources.basicResources.glossary.allAlcohol.term": "All Alcohol",
-  "resources.basicResources.glossary.allAlcohol.text": "The more common type of License in the city, permitting the holding establishment the sale of all alcoholic beverages defined by the state as any liquid intended for human consumption as a beverage and containing one half of one percent (0.05%) or more alcohol by volume.",
+  "resources.basicResources.glossary.allAlcohol.text": "The more common type of License in the city, permitting the holding establishment the sale of all alcoholic beverages defined by the state as any liquid intended for human consumption as a beverage and containing one half of one percent (0.5%) or more alcohol by volume.",
   "resources.basicresources.otherlicense.title": "Other types of Boston licenses",
   "resources.basicresources.otherlicense.2006.title": "2006 License law",
   "resources.basicresources.otherlicense.2006.description": "Created the first set of Restricted Licenses in the City of Boston. Limited the restrictions to Boston Redevelopment Agency designated areas such as Boston Main Streets districts, Empowerment zones, Neighborhoods in the city's urban renewal program, and the South Boston Waterfront.\n\nIt created between 10-25 restricted all-alcohol licenses and 30 Wine & Malt, with special inclusions for 5 going to Hotels, 10 going to current holders looking to upgrade with the rest going to the restricted areas along with 30 Wine & Malt licenses. When these licenses return to the City, they may be allocated to anywhere within the zones defined by the BRA in the law, including the South Boston Waterfront.",
@@ -156,19 +156,6 @@
   "resources.basicResources.otherLicenses.law2012.link": "Session Law - Acts of 2012 Chapter 87",
   "resources.basicResources.otherLicenses.law2014.link": "Session Law - Acts of 2014 Chapter 287",
   "resources.basicResources.otherLicenses.law2024.link": "Bill H.5039",
-
-  "resources.title": "Application Resources and Guides",
-  "resources.text": "Resources and guides through the liquor license application process, from the city of Boston to industry veterans, and leading companies in the industry. These guides will provide step by step instructions that will walk through the application process for any potential licensee.",
-  "resources.cityGuides.title": "City of Boston Guides and Resources",
-  "resources.cityGuides.text": "The City of Boston's Licensing Board (BLB) has provided several guides to help new and existing businesses obtain, update, and change their Licenses. The Licensing Board website provides resources on all types of actions for Licenses, most importantly including a step by step guide going over the application process. They have also helpfully uploaded a video to the City's YouTube channel walking through the application steps.",
-  "resources.blbGuideButton.website": "BLB License Guides (Website)",
-  "resources.blbGuideButton.video": "BLB Application Guide (Video)",
-  "resources.offsiteGuide.title": "Offsite Licensing Application Guide",
-  "resources.offsiteGuide.text": "A comprehensive guide to the application process for obtaining a Liquor License in the City of Boston. Assembled by industry veterans and license advocates, this guide provides detailed step by step instructions for prospective Boston restaurateurs with the knowledge to move through the application process with ease.",
-  "resources.offsiteGuide.website": "Application Guide Document",
-  "resources.toast.title": "Toast Massachusetts Licensing Resource and Information",
-  "resources.toast.text": "A general guide to the state level process of obtaining a Liquor License. Giving a general overview of what to expect when going through the application process as well as general information regarding local restrictions and fees that might apply during the licensing process.",
-  "resources.toast.website": "How to Get a Liquor License in Massachusetts",
 
   "resources.applicationguides.title": "Application Resources and Guides",
   "resources.applicationguides.description": "Resources and guides through the liquor license application process, from the city of Boston to industry veterans, and leading companies in the industry. These guides will provide step by step instructions that will walk through the application process for any potential licensee.",
@@ -216,4 +203,5 @@
   "notFound.heading": "This page isn't on tap at the moment",
   "notFound.message": "The page you are looking for doesn't exist or has moved, make sure you have entered the right URL",
   "notFound.pageTitle": "Page Not Found"
+  
 }

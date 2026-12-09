@@ -66,6 +66,7 @@
   database.recentApplications.allAlcohol": null,
   database.recentApplications.wineAndBeer": null,
   database.recentApplications.applicationDate": null,
+  database.recentApplications.recentApplicationLegend": null;
   database.recentApplications.granted": null,
   database.recentApplications.expired": null,
   database.recentApplications.deferred": null,
@@ -204,4 +205,3 @@
   notFound.pageTitle": null,
 
 }
-
