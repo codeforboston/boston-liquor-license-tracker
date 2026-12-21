@@ -1304,5 +1304,53 @@
         "file_name": "voting_minutes_2026-11-19.pdf",
         "granted_date": "2026-11-18",
         "granted_file": "voting_minutes_2026-11-19.pdf"
+    },
+    {
+        "index": 82,
+        "entity_number": "26",
+        "business_name": "DG Restaurant Blue Hill Inc.",
+        "dba_name": "La Taqueria Taco Bar & Grill",
+        "address": "1132 Blue Hill Ave, Dorchester, MA 02124",
+        "zipcode": "02124",
+        "license_number": "LB-639718",
+        "status": "Granted",
+        "alcohol_type": "All Alcoholic Beverages",
+        "minutes_date": "2026-12-09",
+        "application_expiration_date": null,
+        "file_name": "voting_minutes_2026-12-10.pdf",
+        "granted_date": "2026-12-09",
+        "granted_file": "voting_minutes_2026-12-10.pdf"
+    },
+    {
+        "index": 83,
+        "entity_number": "27",
+        "business_name": "DAA Restaurant Group, LLC",
+        "dba_name": "La Taqueria Taco Bar & Grill",
+        "address": "636 Hyde Park Ave, Roslindale, MA 02131",
+        "zipcode": "02131",
+        "license_number": "LB-639720",
+        "status": "Granted",
+        "alcohol_type": "All Alcoholic Beverages",
+        "minutes_date": "2026-12-09",
+        "application_expiration_date": null,
+        "file_name": "voting_minutes_2026-12-10.pdf",
+        "granted_date": "2026-12-09",
+        "granted_file": "voting_minutes_2026-12-10.pdf"
+    },
+    {
+        "index": 84,
+        "entity_number": "28",
+        "business_name": "Boston Restaurant Bar & Grill LLC",
+        "dba_name": null,
+        "address": "554A Dudley St, Dorchester, MA 02125",
+        "zipcode": "02125",
+        "license_number": "LB-639708",
+        "status": "Deferred",
+        "alcohol_type": "All Alcoholic Beverages",
+        "minutes_date": "2026-12-09",
+        "application_expiration_date": "2028-12-09",
+        "file_name": "voting_minutes_2026-12-10.pdf",
+        "granted_date": null,
+        "granted_file": null
     }
 ]
