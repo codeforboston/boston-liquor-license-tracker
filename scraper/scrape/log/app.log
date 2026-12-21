@@ -7109,3 +7109,186 @@
 2026-12-14 00:29:36,832 - INFO - Download process completed.
 2026-12-14 00:29:36,832 - INFO - Application finished successfully.
 2026-12-14 00:29:36,832 - INFO - Total runtime: 0 minutes 27.36 seconds
+2026-12-21 00:25:14,155 - INFO - Starting Licensing Board Scraper Application
+2026-12-21 00:25:14,155 - INFO - Initializing Scraper Service...
+2026-12-21 00:25:14,155 - INFO - Fetching https://www.boston.gov/departments/licensing-board/licensing-board-information-and-members...
+2026-12-21 00:25:15,362 - INFO - Parsing links...
+2026-12-21 00:25:15,435 - INFO - Saving 459 video links to /home/runner/work/boston-liquor-license-tracker/boston-liquor-license-tracker/scraper/scrape/data/hearing_video_links.json...
+2026-12-21 00:25:15,436 - INFO - Saved data to /home/runner/work/boston-liquor-license-tracker/boston-liquor-license-tracker/scraper/scrape/data/hearing_video_links.json
+2026-12-21 00:25:15,436 - INFO - Extracting dates...
+2026-12-21 00:25:15,438 - INFO - Saving 161 minutes links...
+2026-12-21 00:25:15,438 - INFO - Saved data to /home/runner/work/boston-liquor-license-tracker/boston-liquor-license-tracker/scraper/scrape/data/voting_minutes_links.json
+2026-12-21 00:25:15,438 - INFO - Link stats:
+2026-12-21 00:25:15,438 - INFO - total_links: 678
+2026-12-21 00:25:15,438 - INFO - client_side_links: 16
+2026-12-21 00:25:15,438 - INFO - excluded_links: 42
+2026-12-21 00:25:15,438 - INFO - video_links: 459
+2026-12-21 00:25:15,438 - INFO - minutes_links: 161
+2026-12-21 00:25:15,439 - INFO - Stats logged to /home/runner/work/boston-liquor-license-tracker/boston-liquor-license-tracker/scraper/scrape/data/link_stats_log.csv
+2026-12-21 00:25:15,439 - INFO - Scraping completed.
+2026-12-21 00:25:15,439 - INFO - Initializing Downloader Service with download_dir: ./data/voting_minutes_pdfs
+2026-12-21 00:25:15,439 - INFO - Starting download process...
+2026-12-21 00:25:15,613 - INFO - No change - voting_minutes_2026-01-08.pdf is up to date
+2026-12-21 00:25:15,777 - INFO - No change - voting_minutes_2026-01-29.pdf is up to date
+2026-12-21 00:25:15,976 - INFO - No change - voting_minutes_2026-02-12.pdf is up to date
+2026-12-21 00:25:16,434 - INFO - No change - voting_minutes_2026-03-05.pdf is up to date
+2026-12-21 00:25:16,694 - INFO - No change - voting_minutes_2026-03-26.pdf is up to date
+2026-12-21 00:25:17,017 - INFO - No change - voting_minutes_2026-04-09.pdf is up to date
+2026-12-21 00:25:17,195 - INFO - No change - voting_minutes_2026-04-30.pdf is up to date
+2026-12-21 00:25:17,375 - INFO - No change - voting_minutes_2026-05-07.pdf is up to date
+2026-12-21 00:25:17,533 - INFO - No change - voting_minutes_2026-05-21.pdf is up to date
+2026-12-21 00:25:17,877 - INFO - No change - voting_minutes_2026-06-04.pdf is up to date
+2026-12-21 00:25:18,046 - INFO - No change - voting_minutes_2026-06-25.pdf is up to date
+2026-12-21 00:25:18,252 - INFO - No change - voting_minutes_2026-07-16.pdf is up to date
+2026-12-21 00:25:18,438 - INFO - No change - voting_minutes_2026-08-06.pdf is up to date
+2026-12-21 00:25:18,556 - INFO - No change - voting_minutes_2026-08-18.pdf is up to date
+2026-12-21 00:25:18,805 - INFO - No change - voting_minutes_2026-08-27.pdf is up to date
+2026-12-21 00:25:18,967 - INFO - No change - voting_minutes_2026-09-03.pdf is up to date
+2026-12-21 00:25:19,116 - INFO - No change - voting_minutes_2026-09-24.pdf is up to date
+2026-12-21 00:25:19,322 - INFO - No change - voting_minutes_2026-10-15.pdf is up to date
+2026-12-21 00:25:19,465 - INFO - No change - voting_minutes_2026-10-29.pdf is up to date
+2026-12-21 00:25:19,626 - INFO - No change - voting_minutes_2026-11-19.pdf is up to date
+2026-12-21 00:25:19,807 - INFO - Saved voting_minutes_2026-12-10.pdf
+2026-12-21 00:25:20,037 - INFO - No change - voting_minutes_2025-01-09.pdf is up to date
+2026-12-21 00:25:20,205 - INFO - No change - voting_minutes_2025-01-16.pdf is up to date
+2026-12-21 00:25:20,379 - INFO - No change - voting_minutes_2025-01-23.pdf is up to date
+2026-12-21 00:25:20,547 - INFO - No change - voting_minutes_2025-02-13.pdf is up to date
+2026-12-21 00:25:20,700 - INFO - No change - voting_minutes_2025-02-27.pdf is up to date
+2026-12-21 00:25:20,900 - INFO - No change - voting_minutes_2025-03-06.pdf is up to date
+2026-12-21 00:25:21,087 - INFO - No change - voting_minutes_2025-03-27.pdf is up to date
+2026-12-21 00:25:21,271 - INFO - No change - voting_minutes_2025-04-03.pdf is up to date
+2026-12-21 00:25:21,513 - INFO - No change - voting_minutes_2025-04-17.pdf is up to date
+2026-12-21 00:25:21,685 - INFO - No change - voting_minutes_2025-05-01.pdf is up to date
+2026-12-21 00:25:21,831 - INFO - No change - voting_minutes_2025-05-15.pdf is up to date
+2026-12-21 00:25:21,985 - INFO - No change - voting_minutes_2025-05-29.pdf is up to date
+2026-12-21 00:25:22,163 - INFO - No change - voting_minutes_2025-06-05.pdf is up to date
+2026-12-21 00:25:22,343 - INFO - No change - voting_minutes_2025-06-26.pdf is up to date
+2026-12-21 00:25:22,512 - INFO - No change - voting_minutes_2025-07-17.pdf is up to date
+2026-12-21 00:25:22,667 - INFO - No change - voting_minutes_2025-07-31.pdf is up to date
+2026-12-21 00:25:22,923 - INFO - No change - voting_minutes_2025-08-07.pdf is up to date
+2026-12-21 00:25:23,152 - INFO - No change - voting_minutes_2025-08-28.pdf is up to date
+2026-12-21 00:25:23,317 - INFO - No change - voting_minutes_2025-09-18.pdf is up to date
+2026-12-21 00:25:23,501 - INFO - No change - voting_minutes_2025-10-23.pdf is up to date
+2026-12-21 00:25:24,624 - INFO - No change - voting_minutes_2025-11-06.pdf is up to date
+2026-12-21 00:25:25,371 - INFO - No change - voting_minutes_2025-11-20.pdf is up to date
+2026-12-21 00:25:25,528 - INFO - No change - voting_minutes_2025-12-04.pdf is up to date
+2026-12-21 00:25:25,662 - INFO - No change - voting_minutes_2025-12-18.pdf is up to date
+2026-12-21 00:25:25,830 - INFO - No change - voting_minutes_2024-01-04.pdf is up to date
+2026-12-21 00:25:25,972 - INFO - No change - voting_minutes_2024-02-01.pdf is up to date
+2026-12-21 00:25:26,102 - INFO - No change - voting_minutes_2024-02-08.pdf is up to date
+2026-12-21 00:25:26,263 - INFO - No change - voting_minutes_2024-02-29.pdf is up to date
+2026-12-21 00:25:26,488 - INFO - No change - voting_minutes_2024-03-07.pdf is up to date
+2026-12-21 00:25:26,646 - INFO - No change - voting_minutes_2024-03-28.pdf is up to date
+2026-12-21 00:25:26,809 - INFO - No change - voting_minutes_2024-04-04.pdf is up to date
+2026-12-21 00:25:26,945 - INFO - No change - voting_minutes_2024-04-25.pdf is up to date
+2026-12-21 00:25:27,110 - INFO - No change - voting_minutes_2024-05-01.pdf is up to date
+2026-12-21 00:25:27,261 - INFO - No change - voting_minutes_2024-05-23.pdf is up to date
+2026-12-21 00:25:27,422 - INFO - No change - voting_minutes_2024-06-06.pdf is up to date
+2026-12-21 00:25:27,575 - INFO - No change - voting_minutes_2024-06-26.pdf is up to date
+2026-12-21 00:25:27,745 - INFO - No change - voting_minutes_2024-07-11.pdf is up to date
+2026-12-21 00:25:27,930 - INFO - No change - voting_minutes_2024-08-01.pdf is up to date
+2026-12-21 00:25:28,053 - INFO - No change - voting_minutes_2024-08-08.pdf is up to date
+2026-12-21 00:25:28,238 - INFO - No change - voting_minutes_2024-08-22.pdf is up to date
+2026-12-21 00:25:28,396 - INFO - No change - voting_minutes_2024-09-12.pdf is up to date
+2026-12-21 00:25:28,571 - INFO - No change - voting_minutes_2024-09-26.pdf is up to date
+2026-12-21 00:25:28,706 - INFO - No change - voting_minutes_2024-10-17.pdf is up to date
+2026-12-21 00:25:28,860 - INFO - No change - voting_minutes_2024-10-31.pdf is up to date
+2026-12-21 00:25:29,078 - INFO - No change - voting_minutes_2024-11-14.pdf is up to date
+2026-12-21 00:25:29,234 - INFO - No change - voting_minutes_2024-11-21.pdf is up to date
+2026-12-21 00:25:29,413 - INFO - No change - voting_minutes_2024-12-12.pdf is up to date
+2026-12-21 00:25:29,582 - INFO - No change - voting_minutes_2023-01-05.pdf is up to date
+2026-12-21 00:25:29,770 - INFO - No change - voting_minutes_2023-01-25.pdf is up to date
+2026-12-21 00:25:29,967 - INFO - No change - voting_minutes_2023-02-02.pdf is up to date
+2026-12-21 00:25:30,141 - INFO - No change - voting_minutes_2023-02-16.pdf is up to date
+2026-12-21 00:25:30,292 - INFO - No change - voting_minutes_2023-03-08.pdf is up to date
+2026-12-21 00:25:30,444 - INFO - No change - voting_minutes_2023-03-30.pdf is up to date
+2026-12-21 00:25:30,625 - INFO - No change - voting_minutes_2023-04-06.pdf is up to date
+2026-12-21 00:25:30,790 - INFO - No change - voting_minutes_2023-04-27.pdf is up to date
+2026-12-21 00:25:30,931 - INFO - No change - voting_minutes_2023-05-04.pdf is up to date
+2026-12-21 00:25:31,082 - INFO - No change - voting_minutes_2023-05-25.pdf is up to date
+2026-12-21 00:25:31,271 - INFO - No change - voting_minutes_2023-06-08.pdf is up to date
+2026-12-21 00:25:31,476 - INFO - No change - voting_minutes_2023-06-29.pdf is up to date
+2026-12-21 00:25:31,627 - INFO - No change - voting_minutes_2023-07-20.pdf is up to date
+2026-12-21 00:25:31,779 - INFO - No change - voting_minutes_2023-08-17.pdf is up to date
+2026-12-21 00:25:31,933 - INFO - No change - voting_minutes_2023-09-14.pdf is up to date
+2026-12-21 00:25:32,114 - INFO - No change - voting_minutes_2023-09-28.pdf is up to date
+2026-12-21 00:25:32,252 - INFO - No change - voting_minutes_2023-10-04.pdf is up to date
+2026-12-21 00:25:32,442 - INFO - No change - voting_minutes_2023-10-26.pdf is up to date
+2026-12-21 00:25:32,589 - INFO - No change - voting_minutes_2023-11-02.pdf is up to date
+2026-12-21 00:25:32,753 - INFO - No change - voting_minutes_2023-11-16.pdf is up to date
+2026-12-21 00:25:32,969 - INFO - No change - voting_minutes_2023-12-14.pdf is up to date
+2026-12-21 00:25:33,151 - INFO - No change - voting_minutes_2022-01-06.pdf is up to date
+2026-12-21 00:25:33,285 - INFO - No change - voting_minutes_2022-01-20.pdf is up to date
+2026-12-21 00:25:33,437 - INFO - No change - voting_minutes_2022-01-27.pdf is up to date
+2026-12-21 00:25:33,793 - INFO - No change - voting_minutes_2022-02-03.pdf is up to date
+2026-12-21 00:25:33,943 - INFO - No change - voting_minutes_2022-02-17.pdf is up to date
+2026-12-21 00:25:34,126 - INFO - No change - voting_minutes_2022-03-03.pdf is up to date
+2026-12-21 00:25:34,312 - INFO - No change - voting_minutes_2022-03-24.pdf is up to date
+2026-12-21 00:25:34,445 - INFO - No change - voting_minutes_2022-04-07.pdf is up to date
+2026-12-21 00:25:34,593 - INFO - No change - voting_minutes_2022-04-28.pdf is up to date
+2026-12-21 00:25:34,738 - INFO - No change - voting_minutes_2022-05-05.pdf is up to date
+2026-12-21 00:25:34,930 - INFO - No change - voting_minutes_2022-05-26.pdf is up to date
+2026-12-21 00:25:35,070 - INFO - No change - voting_minutes_2022-06-08.pdf is up to date
+2026-12-21 00:25:35,225 - INFO - No change - voting_minutes_2022-06-30.pdf is up to date
+2026-12-21 00:25:35,384 - INFO - No change - voting_minutes_2022-07-14.pdf is up to date
+2026-12-21 00:25:35,534 - INFO - No change - voting_minutes_2022-07-28.pdf is up to date
+2026-12-21 00:25:35,674 - INFO - No change - voting_minutes_2022-08-04.pdf is up to date
+2026-12-21 00:25:35,818 - INFO - No change - voting_minutes_2022-08-25.pdf is up to date
+2026-12-21 00:25:35,980 - INFO - No change - voting_minutes_2022-09-15.pdf is up to date
+2026-12-21 00:25:36,179 - INFO - No change - voting_minutes_2022-09-29.pdf is up to date
+2026-12-21 00:25:36,334 - INFO - No change - voting_minutes_2022-10-06.pdf is up to date
+2026-12-21 00:25:36,495 - INFO - No change - voting_minutes_2022-10-26.pdf is up to date
+2026-12-21 00:25:36,723 - INFO - No change - voting_minutes_2022-11-03.pdf is up to date
+2026-12-21 00:25:36,869 - INFO - No change - voting_minutes_2022-11-17.pdf is up to date
+2026-12-21 00:25:37,035 - INFO - No change - voting_minutes_2022-12-15.pdf is up to date
+2026-12-21 00:25:37,202 - INFO - No change - voting_minutes_2021-01-21.pdf is up to date
+2026-12-21 00:25:37,345 - INFO - No change - voting_minutes_2021-01-28.pdf is up to date
+2026-12-21 00:25:37,478 - INFO - No change - voting_minutes_2021-02-04.pdf is up to date
+2026-12-21 00:25:37,775 - INFO - No change - voting_minutes_2021-02-25.pdf is up to date
+2026-12-21 00:25:37,933 - INFO - No change - voting_minutes_2021-03-04.pdf is up to date
+2026-12-21 00:25:38,098 - INFO - No change - voting_minutes_2021-04-01.pdf is up to date
+2026-12-21 00:25:38,244 - INFO - No change - voting_minutes_2021-04-08.pdf is up to date
+2026-12-21 00:25:38,381 - INFO - No change - voting_minutes_2021-04-08.pdf is up to date
+2026-12-21 00:25:38,540 - INFO - No change - voting_minutes_2021-04-08.pdf is up to date
+2026-12-21 00:25:38,713 - INFO - No change - voting_minutes_2021-04-20.pdf is up to date
+2026-12-21 00:25:38,852 - INFO - No change - voting_minutes_2021-04-29.pdf is up to date
+2026-12-21 00:25:39,056 - INFO - No change - voting_minutes_2021-05-06.pdf is up to date
+2026-12-21 00:25:39,222 - INFO - No change - voting_minutes_2021-05-27.pdf is up to date
+2026-12-21 00:25:39,359 - INFO - No change - voting_minutes_2021-06-03.pdf is up to date
+2026-12-21 00:25:39,521 - INFO - No change - voting_minutes_2021-06-24.pdf is up to date
+2026-12-21 00:25:39,656 - INFO - No change - voting_minutes_2021-07-01.pdf is up to date
+2026-12-21 00:25:39,844 - INFO - No change - voting_minutes_2021-07-29.pdf is up to date
+2026-12-21 00:25:39,973 - INFO - No change - voting_minutes_2021-08-09.pdf is up to date
+2026-12-21 00:25:40,176 - INFO - No change - voting_minutes_2021-08-26.pdf is up to date
+2026-12-21 00:25:40,315 - INFO - No change - voting_minutes_2021-09-02.pdf is up to date
+2026-12-21 00:25:40,500 - INFO - No change - voting_minutes_2021-09-30.pdf is up to date
+2026-12-21 00:25:40,709 - INFO - No change - voting_minutes_2021-10-07.pdf is up to date
+2026-12-21 00:25:40,871 - INFO - No change - voting_minutes_2021-10-28.pdf is up to date
+2026-12-21 00:25:41,083 - INFO - No change - voting_minutes_2021-11-04.pdf is up to date
+2026-12-21 00:25:41,237 - INFO - No change - voting_minutes_2021-11-18.pdf is up to date
+2026-12-21 00:25:41,371 - INFO - No change - voting_minutes_2021-12-02.pdf is up to date
+2026-12-21 00:25:41,605 - INFO - No change - voting_minutes_2021-12-16.pdf is up to date
+2026-12-21 00:25:41,734 - INFO - No change - voting_minutes_2020-12-23.pdf is up to date
+2026-12-21 00:25:41,863 - INFO - No change - voting_minutes_2020-12-03.pdf is up to date
+2026-12-21 00:25:41,997 - INFO - No change - voting_minutes_2020-11-05.pdf is up to date
+2026-12-21 00:25:42,140 - INFO - No change - voting_minutes_2020-10-29.pdf is up to date
+2026-12-21 00:25:42,261 - INFO - No change - voting_minutes_2020-10-08.pdf is up to date
+2026-12-21 00:25:42,414 - INFO - No change - voting_minutes_2020-10-01.pdf is up to date
+2026-12-21 00:25:42,692 - INFO - No change - voting_minutes_2020-09-17.pdf is up to date
+2026-12-21 00:25:42,870 - INFO - No change - voting_minutes_2020-09-10.pdf is up to date
+2026-12-21 00:25:43,024 - INFO - No change - voting_minutes_2020-09-10.pdf is up to date
+2026-12-21 00:25:43,168 - INFO - No change - voting_minutes_2020-08-20.pdf is up to date
+2026-12-21 00:25:43,296 - INFO - No change - voting_minutes_2020-08-13.pdf is up to date
+2026-12-21 00:25:43,445 - INFO - No change - voting_minutes_2020-07-30.pdf is up to date
+2026-12-21 00:25:43,579 - INFO - No change - voting_minutes_2020-07-16.pdf is up to date
+2026-12-21 00:25:43,725 - INFO - No change - voting_minutes_2020-06-04.pdf is up to date
+2026-12-21 00:25:43,868 - INFO - No change - voting_minutes_2020-05-28.pdf is up to date
+2026-12-21 00:25:44,015 - INFO - No change - voting_minutes_2020-05-21.pdf is up to date
+2026-12-21 00:25:44,220 - INFO - No change - voting_minutes_2020-05-14.pdf is up to date
+2026-12-21 00:25:44,408 - INFO - No change - voting_minutes_2020-05-07.pdf is up to date
+2026-12-21 00:25:44,540 - INFO - No change - voting_minutes_2020-04-23.pdf is up to date
+2026-12-21 00:25:44,699 - INFO - No change - voting_minutes_2020-04-30.pdf is up to date
+2026-12-21 00:25:44,699 - WARNING - Skipping https://boston.justfoia.com/publicportal/home/newrequest: could not parse a date (yyyy-mm-dd)
+2026-12-21 00:25:44,780 - INFO - Download process completed.
+2026-12-21 00:25:44,780 - INFO - Application finished successfully.
+2026-12-21 00:25:44,781 - INFO - Total runtime: 0 minutes 30.63 seconds
