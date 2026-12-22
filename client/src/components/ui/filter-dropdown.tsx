@@ -24,12 +24,12 @@ const DropdownOption = (props: MenuItemProps & {option: DropdownOption}) => {
     <MenuItem 
       id={id}
       textValue={option.name}
-      className={"flex items-center px-[16px] pb-[8px] outline-none hover:bg-font-links-hover"}
+      className={"flex items-center gap-x-2 px-[16px] pb-[8px] outline-none hover:bg-font-links-hover"}
     >
       
       {({isSelected}) => (
         <>
-          <p className='flex-1'>{option.name}</p>
+          <p className='flex-1 whitespace-nowrap'>{option.name}</p>
           {isSelected ? 
             <CheckBox style={{height: "18px", width: "18px"}}/> :
             <CheckBoxOutlineBlank style={{height: "18px", width: "18px"}}/> 
@@ -57,7 +57,23 @@ const FilterDropdown = ({ titleId, label, options, selected, onSelectionChange  
             )}
           >
 
-            <FormattedMessage id={titleId} />
+            {/* Stack the title with invisible copies of every option name so the
+                button (and the menu, which matches its width) is always wide
+                enough for the longest option in the current language. */}
+            <span className="grid text-left">
+              <span className="[grid-area:1/1]">
+                <FormattedMessage id={titleId} />
+              </span>
+              {options.map((opt) => (
+                <span
+                  key={opt.id}
+                  aria-hidden="true"
+                  className="[grid-area:1/1] invisible whitespace-nowrap"
+                >
+                  {opt.name}
+                </span>
+              ))}
+            </span>
             <span className='bg-background-dark w-[.5px] h-[24px]'/>
             <span aria-hidden="true">
               {menuOpen ? 
