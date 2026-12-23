@@ -167,7 +167,7 @@
   "resources.applicationguides.offsiteGuide.description": "A comprehensive guide to the application process for obtaining a Liquor License in the City of Boston. Assembled by industry veterans and license advocates, this guide provides detailed step by step instructions for prospective Boston restaurateurs with the knowledge to move through the application process with ease.",
   "resources.applicationguides.offsiteGuide.website": "Application Guide Document",
   "resources.applicationguides.toast.title": "Toast's Massachusetts Licensing Resources and Information",
-  "resources.applicationguides.toast.text": "A general guide to the state level process of obtaining a Liquor License. Giving a general overview of what to expect when going through the application process as well as general information regarding local restrictions and fees that might apply during the licensing process.",
+  "resources.applicationguides.toast.text": "A general guide to the state-level process of obtaining a Liquor License. It gives a general overview of what to expect when going through the application process as well as general information regarding local restrictions and fees that might apply during the licensing process.",
   "resources.applicationguides.toast.website": "How to Get a Liquor License in Massachusetts",
 
   "resources.agencies.title": "Agencies Involved in the Application Process",
@@ -177,7 +177,7 @@
   "resources.agencies.blb.website": "Boston Licensing Board Webpage",
   "resources.agencies.blb.logoAlt": "Boston Licensing Board logo",
   "resources.agencies.abcc.title": "Alcoholic Beverages Control Commission",
-  "resources.agencies.abcc.text": "The Massachusetts agency which oversees the sale, transportation, possession, purchasing, and manufacturing of alcoholic beverages. Under the state treasury office they are mainly dealt with by the Boston Licensing Board and interactions with licensees is limited.",
+  "resources.agencies.abcc.text": "The Massachusetts agency which oversees the sale, transportation, possession, purchasing, and manufacturing of alcoholic beverages. Under the state treasury office they are mainly dealt with by the Boston Licensing Board and interactions with licensees are limited.",
   "resources.agencies.abcc.website": "Alcoholic Beverages Control Commission Webpage",
   "resources.agencies.abcc.logoAlt": "Alcoholic Beverages Control Commission seal",
   "resources.agencies.ons.title": "Office of Neighborhood Services",
@@ -191,7 +191,7 @@
   "resources.applicationlinks.petitionform.description": "The main form prospective Licensee's will need to fill out when applying for a license from the city of Boston. This form takes all the information you have and submits it to the Boston License Board. It is recommended to look through the resources above before submitting.\n\nNote: You will need to download and fill out all the completed application documents and fees before you submit the applications at the link below.",
   "resources.applicationlinks.petitionform.link": "Alcohol License Petition Form",
   "resources.applicationlinks.abccapplication.title": "ABCC Application",
-  "resources.applicationlinks.abccapplication.description": "The state's application process and form(s), prospective Licensee's will need to fill out several of these forms and submit them alongside the application above.\n\nNote: Most of this process will be undertaken by the Boston Licensing Board, use this link as a reference not an application.",
+  "resources.applicationlinks.abccapplication.description": "The state's application process and form(s). Prospective Licensees will need to fill out several of these forms and submit them alongside the application above.\n\nNote: Most of this process will be undertaken by the Boston Licensing Board. Use this link as a reference, not an application.",
   "resources.applicationlinks.abccapplication.link": "ABCC Application Information",
 
   "comingSoon.backgroundImageAlt": "Rack of wine glasses hanging waiting to be used",
@@ -203,5 +203,4 @@
   "notFound.heading": "This page isn't on tap at the moment",
   "notFound.message": "The page you are looking for doesn't exist or has moved, make sure you have entered the right URL",
   "notFound.pageTitle": "Page Not Found"
-  
 }
