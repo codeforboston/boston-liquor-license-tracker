@@ -28,7 +28,7 @@
 
   "database.availableLicenses.title": "2024 批次牌照",
   "database.availableLicenses.description": "2024 年，一项新法律扩大了波士顿部分地区获取酒类牌照的机会。根据该法律，未来三年内，波士顿市每年将在 13 个邮编区域分别新增 5 张堂饮酒类牌照。",
-  "database.availableLicenses.filterBy": "筛选",
+  "database.availableLicenses.filterBy": "筛选条件",
   "database.availableLicenses.licenseType": "牌照类型",
   "database.availableLicenses.allAlcohol": "全酒类牌照",
   "database.availableLicenses.wineBeerLicenses": "葡萄酒和麦芽饮料牌照",
@@ -43,7 +43,7 @@
   "database.header.nextMeeting": "下次牌照委员会会议时间为：<strong>{nextMeetingDate, date, long}</strong>",
   "database.header.title": "牌照数据库",
   "database.licenseTerminology.header": "基本牌照术语",
-  "database.licenseTerminology.description": "波士顿的牌照类型多样，源于不同的需求、法律和法规。首次办理时，这可能令人困惑。以下列出一些基本牌照术语及其定义，帮助您了解波士顿酒类牌照制度。",
+  "database.licenseTerminology.description": "波士顿的牌照类型多样，源于不同的需求、法律和法规。首次办理时，可能令人困惑。以下列出一些基本牌照术语及其定义，帮助您了解波士顿酒类牌照制度。",
   "database.licenseTerminology.allAlcohol.title": "全酒类牌照（All Alcohol Licenses）：",
   "database.licenseTerminology.allAlcohol.description": "全酒类牌照是最常见的牌照类型，持牌人可向顾客销售所有类别的酒类，包括琴酒、伏特加和朗姆酒等蒸馏酒。",
   "database.licenseTerminology.wineAndBeer.title": "葡萄酒和啤酒牌照（Wine & Beer Licenses）：",
