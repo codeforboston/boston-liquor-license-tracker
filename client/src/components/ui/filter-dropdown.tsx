@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import {Button, Popover, Selection, MenuTrigger, Menu, MenuItem} from 'react-aria-components';
 import { ExpandMore, ExpandLess, CheckBox, CheckBoxOutlineBlank } from '@mui/icons-material';
-import { MenuItemProps } from '@mui/material/MenuItem';
 import { FormattedMessage } from 'react-intl';
 import { buttonVariants } from '@/components/ui/button-variants';
 import { cn } from '@/lib/utils';
@@ -18,11 +17,10 @@ interface FilterDropdownProps {
 }
 
 
-const DropdownOption = (props: MenuItemProps & {option: DropdownOption}) => {
-  const {id, option} = props
+const DropdownOption = ({option}: {option: DropdownOption}) => {
   return (
     <MenuItem 
-      id={id}
+      id={option.id}
       textValue={option.name}
       className={"flex items-center gap-x-2 px-[16px] pb-[8px] outline-none hover:bg-font-links-hover"}
     >

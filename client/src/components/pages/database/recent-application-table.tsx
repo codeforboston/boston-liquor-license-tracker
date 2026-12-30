@@ -171,9 +171,9 @@ const RecentApplicationTable = () => {
 
   const applicationStatusOption = (): DropdownOption[] => {
     return [
-      { id: "react-aria-1", name: applicationStatusTranslation()["granted"] },
-      { id: "react-aria-2", name: applicationStatusTranslation()["expired"] },
-      { id: "react-aria-3", name: applicationStatusTranslation()["deferred"] },
+      { id: "Granted", name: applicationStatusTranslation()["granted"] },
+      { id: "Expired", name: applicationStatusTranslation()["expired"] },
+      { id: "Deferred", name: applicationStatusTranslation()["deferred"] },
     ];
   };
 
@@ -186,24 +186,18 @@ const RecentApplicationTable = () => {
 
   const onStatusSelectionChange = useCallback(
     (keys: Selection) => {
-      setSelectedStatusDropdownOptions(new Set(keys as Set<string>));
+      setSelectedStatusDropdownOptions(keys === "all" ? "all" : new Set(keys));
 
-      const selectedOptions = applicationStatusOption().filter((option) =>
-        (keys as Set<string>).has(option.id.toString()),
-      );
-      console.log(selectedOptions);
+      const statuses =
+        keys === "all"
+          ? new Set(ApplicationStatusTypes)
+          : new Set(
+              [...ApplicationStatusTypes].filter((status) => keys.has(status)),
+            );
 
-      const statuses = selectedOptions.map(
-        (option) => option.name as ApplicationStatusType,
-      );
-
-      if (statuses.length) {
-        setStatusFilter(new Set(statuses));
-      } else {
-        setStatusFilter(ApplicationStatusTypes);
-      }
+      setStatusFilter(statuses.size ? statuses : new Set(ApplicationStatusTypes));
     },
-    [applicationStatusOption],
+    [],
   );
   const totalApplicantsLocalization: string = intl.formatMessage({
     id: "database.recentApplications.totalApplicants",
