@@ -121,7 +121,7 @@
   "map.zipNav.position": "第 {current} 個，共 {total} 個",
   "map.zipNav.announcement": "正在顯示郵遞區號為 {zipCode} 的區域",
 
-  "resources.pageTitle": "牌照申請資源",
+  "resources.pageTitle": "牌照辦理資源",
   "resources.header.description": "瞭解如何申請牌照、申請所需材料、申請流程，以及提交申請後的各項步驟和大致時間安排。此外，本頁面還介紹波士頓市內的其他牌照類型。",
 
   "resources.basicResources.title": "基礎資源",

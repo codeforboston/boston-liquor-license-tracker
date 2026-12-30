@@ -121,7 +121,7 @@
   "map.zipNav.position": "第 {current} 个，共 {total} 个",
   "map.zipNav.announcement": "正在显示邮编为 {zipCode} 的区域",
 
-  "resources.pageTitle": "牌照申请资源",
+  "resources.pageTitle": "牌照办理资源",
   "resources.header.description": "了解如何申请牌照、申请所需材料、申请流程，以及提交申请后的各项步骤和大致时间安排。此外，本页面还介绍波士顿市内的其他牌照类型。",
 
   "resources.basicResources.title": "基础资源",
