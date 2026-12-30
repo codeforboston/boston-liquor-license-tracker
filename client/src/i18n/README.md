@@ -11,6 +11,7 @@ The Boston Liquor License Tracker supports multiple languages and locales. We ai
 - For each locale, there should be a JSON file (named as xx-YY.json using the definitions of xx and YY above) containing a list of all the translatable messages for the locale.
 - The default locale is American English (`en-US`). Any key missing from another locale falls back to the English text.
 - The current selected locale is saved to LocalStorage, so when the user returns to the app the language they see does not change.
+- Without a saved selection, browser locales are matched to supported locales. Chinese locales with the `Hant` or `Hans` script map to Traditional (`zh-TW`) or Simplified (`zh-CN`) Chinese respectively; otherwise, `zh-HK` and `zh-MO` map to `zh-TW`, and `zh-SG` and `zh-MY` map to `zh-CN`. An explicit script takes precedence over the region.
 - To display a translatable message, use a `<FormattedMessage />` element for text, `<FormattedNumber />` element for numbers, or the appropriate element in [this page](https://formatjs.github.io/docs/react-intl/components), with an `id` attribute pointing to the appropriate key in the translation JSON file. If you need to translate element attributes like `aria-label`, use the [imperative API](https://formatjs.github.io/docs/react-intl/api)
 - For additional information, see [the documentation](https://formatjs.github.io/docs/react-intl) for `react-intl`.
 

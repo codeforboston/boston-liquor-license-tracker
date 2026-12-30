@@ -60,6 +60,19 @@ export function getBrowserLocales(): string[] {
   return browserLocales;
 }
 
+function mapChineseLocale(locale: string): string {
+  if (!/^zh(?:-|$)/i.test(locale)) {
+    return locale;
+  }
+
+  const { script, region } = new Intl.Locale(locale);
+  if (script === "Hant") return "zh-TW";
+  if (script === "Hans") return "zh-CN";
+  if (region === "HK" || region === "MO") return "zh-TW";
+  if (region === "SG" || region === "MY") return "zh-CN";
+  return locale;
+}
+
 // Return the best match between the browser and the supported locales
 export function getBestMatchLocale(): Locale {
   // If we have already stored a locale, use it
@@ -68,7 +81,7 @@ export function getBestMatchLocale(): Locale {
     return storedLocale as Locale;
   }
 
-  const browserLocales = getBrowserLocales();
+  const browserLocales = getBrowserLocales().map(mapChineseLocale);
   const supported = Object.keys(supportedLocales);
 
   // Match the best locale
