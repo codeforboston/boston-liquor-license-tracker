@@ -213,7 +213,7 @@ const LicenseAvailabilityTable = () => {
       'database.availableLicenses.zipCode',
       'database.availableLicenses.totalLicenses',
       'database.availableLicenses.licensesAvailable',
-      'database.recentApplications.totalApplicants',
+      'database.availableLicenses.totalApplicants',
       'database.availableLicenses.openApplicants',
       'database.availableLicenses.licensesGranted',
   ]
