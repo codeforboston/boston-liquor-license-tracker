@@ -76,7 +76,7 @@
   "database.recentApplications.totalApplicants": "Total Applicants:",
 
   "home.aboutUs.title": "Who We Are:",
-  "home.aboutUs.weAre.part1": "We are a collection of restaurant owners, bartenders, chefs, and patrons; <b>Just Like You</b>. We understand how hard it is navigating the red tape of liquor licenses in Boston especially as a newcomer.",
+  "home.aboutUs.weAre.part1": "We are a collection of restaurant owners, bartenders, chefs, and patrons; <b>Just Like You</b>. We understand how hard it is navigating the red tape of liquor licenses in Boston, especially as a newcomer.",
   "home.aboutUs.weAre.part2": "From tracking availability, understanding the application process, to the potential hidden costs of obtaining one: there is a lot to keep track of. We’ve made it our mission to demystify the process, and help you get your business off the ground as painlessly as possible.",
   "home.caseStudy.button.read": "READ THE FULL CASE STUDY",
   "home.caseStudy.part1": "Getting a liquor license in Boston has long meant being part of an \"In Club\" of restaurant owners, hospitality companies, and lawyers who've mastered the process. It has historically meant newcomers to the space have struggled to obtain these artificially scarce licenses, and has created droughts in neighborhoods all over the city. Our research has shown a direct correlation between how white a neighborhood is and how many liquor licenses it has.",
@@ -191,7 +191,7 @@
   "resources.applicationlinks.petitionform.description": "The main form prospective licensees will need to fill out when applying for a license from the city of Boston. This form takes all the information you have and submits it to the Boston License Board. It is recommended to look through the resources above before submitting.\n\nNote: You will need to download and fill out all the completed application documents and fees before you submit the applications at the link below.",
   "resources.applicationlinks.petitionform.link": "Alcohol License Petition Form",
   "resources.applicationlinks.abccapplication.title": "ABCC Application",
-  "resources.applicationlinks.abccapplication.description": "The state's application process and form(s). Prospective Licensees will need to fill out several of these forms and submit them alongside the application above.\n\nNote: Most of this process will be undertaken by the Boston Licensing Board. Use this link as a reference, not an application.",
+  "resources.applicationlinks.abccapplication.description": "The state's application process and form(s). Prospective licensees will need to fill out several of these forms and submit them alongside the application above.\n\nNote: Most of this process will be undertaken by the Boston Licensing Board. Use this link as a reference, not an application.",
   "resources.applicationlinks.abccapplication.link": "ABCC Application Information",
 
   "comingSoon.backgroundImageAlt": "Rack of wine glasses hanging waiting to be used",
